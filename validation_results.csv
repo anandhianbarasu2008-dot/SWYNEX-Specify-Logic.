@@ -1,0 +1,4 @@
+test_id,test_case,inputs,expected,observed,pass_fail,evidence
+V01,Normal input,"reset=0, enable=1, input_a=1, input_b=1",1,1,PASS,Logic evaluation returned 1 for the valid all-enabled input combination.
+V02,Missing input,"reset=0, enable=1, input_a=1, input_b=blank",REJECTED: missing input,REJECTED: missing input,PASS,Missing input was detected and rejected; it was not replaced with 0.
+V03,Constraint violation,"reset=0, enable=1, input_a=2, input_b=1",REJECTED: non-binary input,REJECTED: non-binary input,PASS,Input value 2 violates the documented binary 0/1 constraint and was rejected.
